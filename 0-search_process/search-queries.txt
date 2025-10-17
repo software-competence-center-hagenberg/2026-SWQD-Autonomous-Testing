@@ -1,0 +1,15 @@
+("large language model" OR "GPT-3" OR "GPT-4" OR ChatGPT OR "LLM agent") AND ("system testing" OR "system-level testing" OR "software testing" OR "test case generation" OR "automated testing")
+
+IEEE: 214 -> filter by software testing: 91 <- (relevant: 15)
+Springer: 406 -> filter by software testing: 105 <- (relevant: 8)
+Wiley: 52 -> filter by computer science & exclude books: 18 <- (relevant: 1)
+
+
+("agentic AI" OR "llm orchestration" OR"LLM agent") AND ("system testing" OR "system-level testing" OR "autonomous testing" OR "interactive testing" OR "agent-based testing" OR "automated testing")
+
+ACM: 68 <- (only 17 are not proceedings) (relevant: 3)
+
+("agentic AI" OR "llm orchestration" OR"LLM agent") AND ("system testing" OR "acceptance testing" OR "UI testing" OR "GUI testing" OR "usability testing")
+
+ACM: 74 <- (only 19 are not proceedings; 8 new results) (relevant: 3 new ones)
+Google Scholar: 234 <- (relevant: 13 new ones)
